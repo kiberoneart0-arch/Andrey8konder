@@ -1,0 +1,154 @@
+:root {
+    --primary-color: #ff85a2;
+    --secondary-color: #ffe3e3;
+    --text-color: #5a3a4a;
+    --bg-gradient: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+    --spring-gradient: linear-gradient(to bottom, #e6f7ff, #fff0f5);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: var(--spring-gradient);
+    color: var(--text-color);
+    overflow-x: hidden;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Плавающие элементы на фоне */
+.floating-heart {
+    position: fixed;
+    top: -10%;
+    font-size: 2rem;
+    animation: floatDown 10s linear infinite;
+    z-index: 0;
+    opacity: 0.6;
+    user-select: none;
+}
+
+@keyframes floatDown {
+    0% { transform: translateY(0) rotate(0deg); }
+    100% { transform: translateY(110vh) rotate(360deg); }
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    z-index: 1;
+    text-align: center;
+    margin: 20px 0;
+    border: 2px solid white;
+}
+
+header h1 {
+    font-family: 'Pacifico', cursive;
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 0px rgba(255, 255, 255, 0.5);
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+.image-container {
+    margin: 20px 0;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(255, 133, 162, 0.3);
+    border: 5px solid white;
+    transform: rotate(-2deg);
+    transition: transform 0.3s ease;
+}
+
+.image-container:hover {
+    transform: rotate(0deg) scale(1.02);
+}
+
+.main-gif {
+    width: 100%;
+    height: auto;
+    display: block;
+    max-height: 300px;
+    object-fit: cover;
+}
+
+.message {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #444;
+}
+
+/* Стили игры */
+.game-section {
+    margin-top: 30px;
+    border-top: 2px dashed var(--primary-color);
+    padding-top: 20px;
+}
+
+.game-section h2 {
+    font-family: 'Pacifico', cursive;
+    color: #4caf50;
+}
+
+.score-board {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 10px 0;
+    color: var(--primary-color);
+}
+
+canvas {
+    background: #fff;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    cursor: pointer;
+    max-width: 100%;
+    touch-action: none; /* Чтобы на телефоне не скроллилось во время игры */
+}
+
+button {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s, transform 0.1s;
+    font-family: 'Pacifico', cursive;
+}
+
+button:hover {
+    background: #ff6b8b;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+footer {
+    margin-top: 30px;
+    font-size: 0.9rem;
+    color: #aaa;
+}

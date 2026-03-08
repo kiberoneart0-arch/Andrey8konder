@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С 8 Марта, Любимая Мама!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Фоновые элементы -->
+    <div class="bg-overlay"></div>
+    <div class="floating-heart" style="left: 10%; animation-delay: 0s;">💖</div>
+    <div class="floating-heart" style="left: 30%; animation-delay: 2s;">🌸</div>
+    <div class="floating-heart" style="left: 70%; animation-delay: 4s;">🌷</div>
+    <div class="floating-heart" style="left: 90%; animation-delay: 1s;">💖</div>
+
+    <div class="container">
+        <header>
+            <h1>С 8 Марта, Мама! 💐</h1>
+            <p class="subtitle">От твоего сына Андрея</p>
+        </header>
+
+        <section class="main-card">
+            <div class="image-container">
+                <!-- Сюда вставится твоя гифка -->
+                <img src="2.gif" alt="Поздравление" class="main-gif">
+            </div>
+            
+            <div class="message">
+                <p>Мамочка, ты самая лучшая!</p>
+                <p>Желаю тебе весеннего настроения, цветов и улыбок каждый день!</p>
+            </div>
+        </section>
+
+        <section class="game-section">
+            <h2>🎮 Мини-игра: Собери цветы</h2>
+            <p>Нажми на экран, чтобы поймать падающие цветы!</p>
+            <div class="score-board">Счет: <span id="score">0</span></div>
+            <canvas id="gameCanvas"></canvas>
+            <button id="startBtn" onclick="startGame()">Начать игру</button>
+        </section>
+
+        <footer>
+            <p>Сделано с любовью ❤️</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
